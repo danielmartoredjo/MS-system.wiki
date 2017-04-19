@@ -1,4 +1,7 @@
 # Welcome to the MS-systeem wiki!
+Some URL's
+[ROSberry install guide](http://wiki.ros.org/ROSberryPi/)
+[ROS wiki](http://wiki.ros.org/)
 
 ## Preparing windows host for ethernet connection (Ignore steps 3 to 8)
 1. go to "Control Panel > Network and internet > Network and Sharing Center"
