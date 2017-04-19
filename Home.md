@@ -1,4 +1,10 @@
-Welcome to the MS-systeem wiki!
+# Welcome to the MS-systeem wiki!
+
+## Preparing windows host for ethernet connection
+<insert text>
+
+## Connecting to the raspberry pi with ssh
+Raspberry Pi Hostname: mspi
 
 Connecting with the raspberry with linux based OS:
 1. Open terminal
