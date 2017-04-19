@@ -24,7 +24,7 @@ In cmd enter command "ping pi-desktop". This will show the ip-address
 2. Open a terminal
 3. enter the command
 
-Connecting with the raspberry with linux based OS:
+## Connecting with the raspberry with linux based OS:
 1. Open terminal
 2. Execute command "ssh pi@xxx.xxx.xxx.xxx", where xxx.xxx.xxx.xxx is the ip address previously obtained.
 3. when prompted for a password, enter the password
