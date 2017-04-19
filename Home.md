@@ -1,6 +1,6 @@
 # Welcome to the MS-systeem wiki!
 Some URL's
-[ROSberry install guide](http://wiki.ros.org/ROSberryPi/)
+[ROSberry install guide](http://wiki.ros.org/ROSberryPi/),
 [ROS wiki](http://wiki.ros.org/)
 
 ## Preparing windows host for ethernet connection (Ignore steps 3 to 8)
