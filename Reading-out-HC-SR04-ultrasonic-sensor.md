@@ -17,5 +17,10 @@ Once it is completed, do the following:
 
 First of a script needs to be made using nano. Here the GPIO ports will be configured.
 
+![](https://github.com/danielmartoredjo/MS-system/blob/wiki-gpioscript/wiki-images/afbeelding.png)
 
-Run the gpioexport script that can be f
+In the picture above we can see how the GPIO gets configured.
+
+When the script is finished it can be run by entering.
+
+> sudo ./gpioexport.sh
