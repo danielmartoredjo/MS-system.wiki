@@ -10,7 +10,8 @@ Open terminal and install tightvncserver by executingg the following command:
 
 create a new server in the terminal as follows:  
 >vncserver :1 -geometry 1920x1080 -depth 24  
->tightvncpasswd  
+>tightvncpasswd    
+
 now enter a password (You can just use "raspberry")
 
 # Establishing connection
