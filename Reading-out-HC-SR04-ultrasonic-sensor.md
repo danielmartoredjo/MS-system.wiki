@@ -11,4 +11,11 @@ After this find the clone or download button on the github copy the link to clip
 Once it is completed, do the following:
 
 > cd ~/catkin_ws 
-> catkin_make
+> catkin_make 
+
+# Setting up the GPIO
+
+First of a script needs to be made using nano. Here the GPIO ports will be configured.
+
+
+Run the gpioexport script that can be f
