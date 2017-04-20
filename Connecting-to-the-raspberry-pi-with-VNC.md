@@ -1,7 +1,7 @@
 # Preparing the PC (unix)
 Open terminal and install remmina by executing the following command:  
-sudo apt-get update  
-sudo apt-get install remmina  
+>sudo apt-get update
+>sudo apt-get install remmina  
 
 # Preparing the raspberry pi
 Open terminal and install tightvncserver by executingg the following command:  
