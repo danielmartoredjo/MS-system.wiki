@@ -1,7 +1,8 @@
-#Getting the git clone
+# Getting github repository 
+
 Open terminal and navigate to src folder in your catkin workspace:
 
-cd ~/catkin_ws/src
+> cd ~/catkin_ws/src
 
 Then clone the repository using:
 
