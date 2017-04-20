@@ -25,6 +25,8 @@ When the script is finished it can be run by entering.
 
 > sudo ./gpioexport.sh
 
+The HC-SR04 module can now be connected to the GPIO according to the configuration. Trigger should be connected to the a GPIO pin set on output. Echo should have an 1k resistor in serie and has to be connected to a pin set to input. The Vcc is connected to the 5v and the ground to the ground  
+
 Now everything is configured and the roscore can be start. Then a new terminal should be opened where the rosnode is going to be running. (more on this can be found at [ROS tutorials](wiki.ros.org/ROS/Tutorials).) 
 
 > rosrun hc_sr04 hc_sr04_node
