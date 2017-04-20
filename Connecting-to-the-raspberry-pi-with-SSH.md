@@ -13,8 +13,8 @@
 12. OK
 
 # Aqcuire ip adress of the raspberry pi
-Raspberry Pi Hostname: pi-desktop
-Password: "raspberry"
+Raspberry Pi Hostname: pi-desktop  
+Password: "raspberry"  
 In cmd enter command "ping pi-desktop". This will show the ip-address
 
 # Connecting to the raspberry pi with ssh
