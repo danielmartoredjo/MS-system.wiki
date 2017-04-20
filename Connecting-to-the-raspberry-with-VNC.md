@@ -14,5 +14,7 @@ tightvncpasswd
 
 # Establishing connection
 On the PC open remmina and make a new connection with the corresponding settings. It should look like this:
+
 ![](https://github.com/danielmartoredjo/MS-system/blob/master/wiki-images/VNC.PNG)
+
 Now connect and viola.
