@@ -24,3 +24,15 @@ In the picture above we can see how the GPIO gets configured.
 When the script is finished it can be run by entering.
 
 > sudo ./gpioexport.sh
+
+Now everything is configured and the roscore can be start. Then a new terminal should be opened where the rosnode is going to be running. (more on this can be found at [ROS tutorials](wiki.ros.org/ROS/Tutorials).) 
+
+> rosrun hc_sr04 hc_sr04_node
+
+This terminal will show if the sensors are connected correctly by showing an error message.
+
+Next up the following code can be used to find all the currently running topics. If these topics are echoed the terminal will show the data that is generated and published on the topic.
+
+> rostopic list
+> rostopic echo /{topic name} 
+
