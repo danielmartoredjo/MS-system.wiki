@@ -8,5 +8,7 @@ Some usefull git commands:
 * `git branch <option>`: List, create, or delete branches.
 * `git branch -a`: Shows all branches
 * `git checkout <branch>`: Switch branches or restore working tree files
+* `git add <files>`: Add file contents to the index
+* `git status`: Show the working tree status
 * `git commit`: create a commit (local)
 * `git push`: push local commits to the remote (online). **Always pull before pushing**
