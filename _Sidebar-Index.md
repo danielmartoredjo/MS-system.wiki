@@ -4,6 +4,6 @@
 * Connecting to the Raspberry Pi (SSH)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Linux-Host)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Windows-Host)
-* Connecting to the Raspberry Pi (VNC)
-  * via Linux host
-  * via Windows host
+* [Connecting to the Raspberry Pi (VNC)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
+  * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
+  * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
