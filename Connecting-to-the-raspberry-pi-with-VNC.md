@@ -1,4 +1,6 @@
-# Preparing the PC (unix)
+This method works for linux operating systems. A Windows host can still use this method with the use of a virtual machine running a linux OS.
+
+# Preparing the Host (linux)
 Open terminal and install remmina by executing the following command:  
 >sudo apt-get update  
 >sudo apt-get install remmina  
