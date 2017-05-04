@@ -1,7 +1,7 @@
 * [Home](https://github.com/danielmartoredjo/MS-system/wiki)
 * [About ROS](https://github.com/danielmartoredjo/MS-system/wiki/About-ROS)
 * [About Git](https://github.com/danielmartoredjo/MS-system/wiki/About-Git)
-* Connecting to the Raspberry Pi (SSH)
+* [Connecting to the Raspberry Pi (SSH)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-SSH)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Linux-Host)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Windows-Host)
 * [Connecting to the Raspberry Pi (VNC)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
