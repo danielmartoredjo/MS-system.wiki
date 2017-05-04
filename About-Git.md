@@ -7,5 +7,6 @@ Some usefull git commands:
 * `git pull` "Fetch from and integrate with another repository or a local branch"
 * `git branch <option>`: "List, create, or delete branches".
 * `git branch -a`: shows all branches
+* `git checkout <branch>`: "Switch branches or restore working tree files"
 * `git commit`: create a commit (local)
 * `git push`: push local commits to the remote (online). **Always pull before pushing**
