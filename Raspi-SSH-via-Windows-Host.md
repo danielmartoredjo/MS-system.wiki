@@ -14,9 +14,9 @@
 12. OK
 
 # Acquire ip address of the raspberry pi
-Raspberry Pi Hostname: pi-desktop  
+Raspberry Pi Hostname: mspi  
 Password: "raspberry"  
-In cmd enter command "ping pi-desktop". This will show the ip-address
+In cmd enter command "ping mspi". This will show the ip-address
 
 # Connecting to the raspberry pi with ssh
 ## 1. Using a virtual machine with Linux.
@@ -30,7 +30,8 @@ PuTTY is a executable for windows which can be downloaded from their official we
 1. Start PuTTY.
 2. Select "Session" in the category side-bar.
 3. Select "SSH" in the "Connection type" box.
-4. Enter the Host Name (or IP address): "pi-desktop" or "pi@pi-desktop" or "xxx.xxx.xxx.xxx" or "pi@xxx.xxx.xxx.xxx", where xxx.xxx.xxx.xxx is the ip address previously obtained.
+4. Enter the Host Name (or IP address): "mspi" or "pi@mspi" or "xxx.xxx.xxx.xxx" or "pi@xxx.xxx.xxx.xxx", where xxx.xxx.xxx.xxx is the ip address previously obtained.
 5. Set the Port to 22.
 6. Open the connection.
-7. Enter the password and done.
+7. Enter the user name "pi" if prompted (Only of you didn't use the pi@ in putty)
+8. Enter the password and done.
