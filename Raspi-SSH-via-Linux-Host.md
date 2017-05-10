@@ -7,7 +7,7 @@
 # Acquire ip address
 1. Open the terminal
 2. type in the command "hostname -I" which will return multiple ip addresses. One of these (untested: 10.42.0.1) is the ip address of the ethernet connection
-3. use nmap to find the raspberry pi: "nmap -sh 10.42.0.0/24". This should return another ip address besides the host ip. This is the IP address of the raspberry pi
+3. use nmap to find the raspberry pi: "nmap -sn 10.42.0.0/24". This should return another ip address besides the host ip. This is the IP address of the raspberry pi
 4. Take note of the raspberry pi's ip addresss
 
 # Connecting to the raspberry
