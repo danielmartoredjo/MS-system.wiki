@@ -13,5 +13,5 @@ file name: `pwm_drv`
 ## Write
 Start: `S`  
 Stop:  `C`  
-Change Motor active time: 'M2000' -- set the motor pwm active time to 2000 microseconds  
-Change Axis active time: 'A1400' -- set the axis pwm active time to 1400 microseconds  
+Change Motor active time: `M2000` -- set the motor pwm active time to 2000 microseconds  
+Change Axis active time: `A1400` -- set the axis pwm active time to 1400 microseconds  
