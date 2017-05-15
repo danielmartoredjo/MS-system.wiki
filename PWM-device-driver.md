@@ -4,7 +4,7 @@ navigate to the directory, then
 `sudo insmod PWM_device_driver.ko`
 
 # commands for the device driver
-file location: `/sys/class/pwm_cl/`  
+file location: `/dev/`  
 file name: `pwm_drv`  
 
 ## Read return:
