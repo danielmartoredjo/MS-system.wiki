@@ -15,11 +15,12 @@ file name: `pwm_drv`
 `F60M1680A1450`  -- Frequentie 60 Hz, Motor active time 1680 us, Axis active 1450  
 
 ## Write
-Start: `S`  
-Stop:  `C`  
-Change Motor active time: `M2000` -- set the motor pwm active time to 2000 microseconds  
-Change Axis active time: `A1400` -- set the axis pwm active time to 1400 microseconds  
+Start: "S"  
+Stop:  "C"  
+Change Motor active time: "M2000" -- set the motor pwm active time to 2000 microseconds  
+Change Axis active time: "A1400" -- set the axis pwm active time to 1400 microseconds  
 ### note: 
 **Always send either 1 or 5 characters.**  
 **Send only chars (String)**  
-example: `M0080` -- set the motor pwm active time to 80 microseconds.
+**Always send in upper cases**  
+example: "M0080" -- set the motor pwm active time to 80 microseconds.
