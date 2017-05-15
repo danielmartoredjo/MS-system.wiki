@@ -7,14 +7,25 @@ navigate to the directory, then
 `make`  
 `sudo insmod PWM_device_driver.ko`
 
+# Set read and write priority
+Only use this responsibly. 
+login as super user: `sudo su`  
+navigate to the char device driver `cd /dev/`  
+change the priorities: `chmod 0664 pwm_drv`  
+logout from super user: `exit`  
+
+Skipping this step might result in not being able to read/write to the char device driver.  
+If you still can't read/write properly after this step, try 0666 as priority.  
+If all else fails.. consult google.  
+
 # Commands for the device driver
 file location: `/dev/`  
 file name: `pwm_drv`  
 
-## Read return:
+## Read return: (cat /dev/pwm_drv)
 `F60M1680A1450`  -- Frequentie 60 Hz, Motor active time 1680 us, Axis active 1450  
 
-## Write
+## Write (echo "Message" > /dev/pwm_drv)
 Start: "S"  
 Stop:  "C"  
 Change Motor active time: "M2000" -- set the motor pwm active time to 2000 microseconds  
