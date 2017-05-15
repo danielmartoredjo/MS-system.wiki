@@ -8,6 +8,15 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=33&t=82575
 
 Example code for finding bluetooth
 https://people.csail.mit.edu/albert/bluez-intro/c404.html
+don't forget: gcc -o name name.c -lbluetooth
 
 Discoverable
+(cd bluezXX/test)
 https://raspberrypi.stackexchange.com/questions/7236/what-commands-do-i-use-to-make-bluetooth-discoverable-on-rpi-running-raspbian
+
+nice functions
+hcitool
+sudo hcitool lescan
+
+B8:27:EB:70:15:29
+B8:27:EB:AF:FF:31
