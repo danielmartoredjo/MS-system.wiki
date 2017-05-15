@@ -1,9 +1,13 @@
+# Pinout setup
+Motor PWM output: GPIO18.  
+Axis PWM output: GPIO17.  
+
 # Running the device driver
 navigate to the directory, then
 `make`  
 `sudo insmod PWM_device_driver.ko`
 
-# commands for the device driver
+# Commands for the device driver
 file location: `/dev/`  
 file name: `pwm_drv`  
 
