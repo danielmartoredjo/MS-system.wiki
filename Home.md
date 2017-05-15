@@ -13,4 +13,5 @@ Index
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
 * Other
   * [Reading out HC SR04 ultrasonic sensor](https://github.com/danielmartoredjo/MS-system/wiki/Reading-out-HC-SR04-ultrasonic-sensor)
+  * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)
 * [Troubleshooting](https://github.com/danielmartoredjo/MS-system/wiki/Troubleshooting)
