@@ -15,3 +15,5 @@ Start: `S`
 Stop:  `C`  
 Change Motor active time: `M2000` -- set the motor pwm active time to 2000 microseconds  
 Change Axis active time: `A1400` -- set the axis pwm active time to 1400 microseconds  
+### note: Always send either 1 or 5 characters.
+example: `M0080` -- set the motor pwm active time to 80 microseconds.
