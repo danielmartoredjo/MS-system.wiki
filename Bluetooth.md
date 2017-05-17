@@ -25,4 +25,4 @@ B8:27:EB:70:15:29
 B8:27:EB:AF:FF:31
 
 ### (research)
-https://www.cnet.com/news/why-android-is-safe-from-a-wannacry-like-ransomware-attack/
+https://www.cnet.com/how-to/how-to-setup-bluetooth-on-a-raspberry-pi-3/
