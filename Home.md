@@ -12,8 +12,9 @@ Index
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
 * Other/WIP
+  * [GPIO Mapping](https://github.com/danielmartoredjo/MS-system/wiki/GPIO's-pinout)  
+  * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)  
   * [Reading out HC SR04 ultrasonic sensor](https://github.com/danielmartoredjo/MS-system/wiki/Reading-out-HC-SR04-ultrasonic-sensor)
-  * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)
   * [Hall sensor calculations (wheel)](https://github.com/danielmartoredjo/MS-system/wiki/Hall-sensor-calculations-(wheel))
   * [PWM device driver](https://github.com/danielmartoredjo/MS-system/wiki/PWM-device-driver)
   * [Rc Car Controls (PWM)](https://github.com/danielmartoredjo/MS-system/wiki/Rc-Car-Controls-(PWM))
