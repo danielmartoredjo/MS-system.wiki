@@ -1,0 +1,1 @@
+https://wbond.net/sublime_packages/sftp/installation
