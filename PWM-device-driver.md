@@ -1,5 +1,4 @@
 # Installing nessesary headers
-Type in console the following
 `sudo apt-get install raspberrypi-kernel-headers`
 
 # Pinout setup
