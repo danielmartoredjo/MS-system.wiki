@@ -17,4 +17,5 @@
   * [PWM device driver](https://github.com/danielmartoredjo/MS-system/wiki/PWM-device-driver)
   * [Rc Car Controls (PWM)](https://github.com/danielmartoredjo/MS-system/wiki/Rc-Car-Controls-(PWM))
   * [Snelheid van de auto](https://github.com/danielmartoredjo/MS-system/wiki/Snelheid-van-de-auto)
+  * [Sublime text editor for file editing](https://github.com/danielmartoredjo/MS-system/wiki/Sublime-text-editor-for-file-editing)
 * [Troubleshooting](https://github.com/danielmartoredjo/MS-system/wiki/Troubleshooting)
