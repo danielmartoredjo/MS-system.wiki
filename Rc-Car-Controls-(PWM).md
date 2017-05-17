@@ -12,4 +12,12 @@ De tijden voor het hoge signaal staan in de tabel hieronder.
 ![](https://github.com/danielmartoredjo/MS-system/blob/064c9c0c4b0553773159344bea6c6d4eee206b89/wiki-images/tabeltijden.jpg)
 Tabel 1: Tijden hoog signaal (met een fase van 16 ms)
 
+Motor stationary pulsewidth threshold:  
+- max: 1560 us
+- min: 1480 us
+
+Motor driving on slow speed. Schmitt trigger. Start on 1600 pwm and decrease to 1580. 1580 is absolute minimum. 
+
+Wheel Axis pulse width vs angle.
+
 In verband met de ESC bij de throttle moet er eerst een 1.52 ms signaal gestuurd worden bij startup, daarna kan een ander signaal gestuurd worden. Wordt dit niet gedaan dan werkt de hele throttle niet
