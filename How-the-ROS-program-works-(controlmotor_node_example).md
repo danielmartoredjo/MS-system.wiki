@@ -6,6 +6,7 @@ When located inside the nodes map which is located at:
 The folders and files shown in the following image should be present.
 ![](https://github.com/danielmartoredjo/MS-system/blob/ros/wiki-images/controlmotor_node.PNG)  
 
+# The package.xml    
 When opening the file `package.xml` the package information is shown. This needs to be changed according to the node that is used. Out of this package only the lines that need to be changed per node are given.
 
 ```xml
@@ -15,7 +16,8 @@ When opening the file `package.xml` the package information is shown. This needs
 ```
 Here it is evident that the **name** in this case should be controlmotor since it is for the controlmotor-node. The version of the package can be changed if the package is finished then it should be set to **version** 1.0.0 this is done for clarity. At last the **discription** should be `The <name> package`. 
 
-After this also the CMakelist.txt file needs to be eddited accordingly. Here will also only the code be shown that needs to be changed per node.  
+# The CMakelist.txt 
+In this part the CMakelist.txt file will be eddited accordingly. Here will also only the code be shown that needs to be changed per node.  
 The first line that needs changing is `project(<name>)` here in the name of the package should be stated to keep the whole node consistent.
 Next up **find_package** should look like this:
 ```xml
@@ -57,7 +59,7 @@ target_link_libraries(controlmotor_node
 )
 ```
 
-
+# The messages  
 If the folder is changed to msg the following file should be located there.  
 `*_sensor.msg`  
 (*) = name to make it clear to which node it belongs.
