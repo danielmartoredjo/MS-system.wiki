@@ -10,10 +10,37 @@ If the folder is changed to msg the following file should be located there.
 `*_sensor.msg`  
 (*) = name to make it clear to which node it belongs.
 
-Inside this file the data that is published to the node is put. Here only the type of the published variable is given and the name. If this variable with the stated type exists on the node it will be shown on the msg. 
+Inside this file the data that is published to the node is put. Here only the type of the published variable is given and the name. If this variable with the stated type exists on the node it will be shown on the msg. Due to this node not having any publishes on it. The example will show the `.msg` file of the motor_drive_node.  
 ```
+Header header           # timestamp in the header is the time the ranger
+                        # returned the distance reading
 
+string sensor_id        # gives sensor id 
+
+float32 pwA     # value the Axis pulse width is set too
+
+float32 pwM    # value the Motor pulse width is set too
 ```
+In the code writing to this values is done by:
+
+```objective-c  
+motor_drive::drive_sensor drive;
+drive.sensor_id = "motor_drive";
+
+while(ros::ok()) {
+    for (int i = 0; i < motor_drives.size(); ++i) {
+      drive.header.stamp = ros::Time::now(); //pu
+      motor_drives[i].pwA = pwA;
+      motor_drives[i].pwM = pwM;
+      drive.pwA = motor_drives[i].motor_axis();
+      drive.pwM = motor_drives[i].motor_speed();
+      drive_pubs[i].publish(drive);
+    }
+}
+```
+Every thing in the code that is written as `drive.*` is a variable that is stated in the `.msg` file. If during the running of the nodes you want to see the values that get published to the msg you need to excute the following command in the terminal.  
+`rostopic echo /*`  
+(*) = the name of the node. 
 
 # Code example  
 On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
