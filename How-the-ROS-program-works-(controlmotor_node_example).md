@@ -23,7 +23,7 @@ float32 pwM    # value the Motor pulse width is set too
 ```
 In the code writing to this values is done by:
 
-```objective-c  
+```objective-c 
 motor_drive::drive_sensor drive;
 drive.sensor_id = "motor_drive";
 
