@@ -1,12 +1,15 @@
-|GPIO | Pin # | Purpose |
-|---|---|---|
-| 02 |  03 | Empty |
-| 24 | 18 | Sonar_0 Trigger |
-| 25 | 22 | Sonar_0 Echo |
-| 22 | 15 | Sonar_1 Trigger |
-| 23 | 16 | Sonar_1 Echo |
-| 18 | 12 | Sonar_2 Trigger |
-| 27 | 13 | Sonar_2 Echo |
-| 21 | 40 | IR_0 |
-| 19 | 35 | PWM_Motor |
-| 26 | 37 | PWM_Axis |
+|GPIO | Pin # | Purpose | Direction|
+|---|---|---|---|
+| 02 |  03 | Empty | None |
+| 19 | 35 | PWM_Motor | out |
+| 26 | 37 | PWM_Axis | out |
+| 21 | 40 | IR_0 | in |
+| 5 | 29 | Hunt_0 | in |
+| 6 | 31 | Hunt_1 | in |
+| 24 | 18 | Sonar_0 Trigger | out |
+| 25 | 22 | Sonar_0 Echo | in |
+| 22 | 15 | Sonar_1 Trigger | out |
+| 23 | 16 | Sonar_1 Echo | in |
+| 18 | 12 | Sonar_2 Trigger | out |
+| 27 | 13 | Sonar_2 Echo | in |
+
