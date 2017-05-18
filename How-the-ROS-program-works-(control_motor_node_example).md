@@ -1,0 +1,92 @@
+#Code example  
+On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
+
+`#include <vector>
+#include <std_msgs/Float32.h> //nodig om naar de std_msgs/Float32 te kunnen publishen.
+#include <stdio.h>
+#include <unistd.h>
+#include <stdlib.h>
+#include <ros/ros.h>
+#include <controlmotor/control_sensor.h> //nodig om de custom msg te gebruiken
+#include <wiringPi.h>
+
+using namespace std;
+
+float hc_range;
+
+namespace controlmotor_node {
+//Github commments
+
+ class Control {
+  public:
+   Control(int d) : signal_(d) {
+     pinMode(signal_, INPUT);
+     }
+ private:
+  int signal_;
+ }; 
+}
+
+
+float npwM = 1520; //variable voor de motorcontrol
+float npwA = 1380; //variable voor de axiscontrol
+float pwm(void) //pwm functie
+{
+  if(hc_range >= 25.0) //kijkt wanneer de opgehaalde range >= 25
+  {
+   npwA = 1650; //zet the axis actieve periodetijd op 1650 us
+   npwM = 1600; //zet the motor actieve periodetijd op 1600 us
+  }
+  else if(hc_range < 25.0) //kijkt wanneer de opgehaalde range < 25
+  {
+   npwA = 1100; //zet the axis actieve periodetijd op 1100 us
+   npwM = 1400; //zet the motor actieve periodetijd op 1400 us
+  } 
+ return 0;
+}
+
+// dit is de subcriber functie, deze haalt de data op die in de hc_sr04Cb op std_msgs/Float32 komt.
+void hc_sr04Cb(const std_msgs::Float32::ConstPtr& msg){
+hc_range  = msg->data; //hier wordt de data van de msg in de variable hc_range gezet
+}
+
+
+
+int main(int argc, char **argv) {
+  ROS_INFO("Starting node"); // bericht dat de node start
+  ros::init(argc, argv, "controlmotor"); //geef de naam van de node
+  ros::NodeHandle node; //is nodig voor interne node handling van ros
+  ros::Rate rate(10);  // geeft the update snelheid van de node naar de subscribers/publishers in Hz
+  
+
+  //stelt in welke pinnen het programma gebruikt alleen dit werkt niet helemaal via deze manier.
+  //wss kan dit weg gelaten worden omdat de pinnnen nu via een script worden gezet 
+  wiringPiSetupSys();
+  vector<controlmotor_node::Control> controlmotors;
+  controlmotors.push_back(controlmotor_node::Control(18));
+
+  //maakt een schrijven/publisher aan, hier schrijft hij naar de node motor_speed en hij stuurt een Float32.
+  ros::Publisher speed_pubs = node.advertise<std_msgs::Float32>("motor_speed", 100); 
+  //maakt een schrijven/publisher aan, hier schrijft hij naar de node motor_axis en hij stuurt een Float32.
+  ros::Publisher axis_pubs = node.advertise<std_msgs::Float32>("motor_axis", 100);
+
+  /*maakt een luisteraar/subscriber aam, hier luisterd hij naar de node hc_sr04_range. Wanneer er iets op gepublished wordt
+  gaat dat naar de eerder genoemde subscriber functie. Hier moet dan het juiste formaat informatie uitgehaald worden.*/
+  ros::Subscriber sub = node.subscribe("hc_sr04_range", 1000, hc_sr04Cb);
+
+  
+  std_msgs::Float32 npwA_send; //mischien ook overbodig, maar hier wordt een variable gemaakt van hetzelfde type als de msg
+  std_msgs::Float32 npwM_send;
+  while(ros::ok()) {
+    pwm();
+    npwA_send.data = npwA; //hier wordt de in de if state genoemde variable in de variable gezet die hierboven gegeven is.
+    npwM_send.data = npwM;
+    axis_pubs.publish(npwA_send); //nu wordt de variable gepublished naar axis_pubs, dat is de motor_axis node die een float32 published
+    speed_pubs.publish(npwM_send);
+    ros::spinOnce(); //standaard ros functie
+    rate.sleep(); //laat de node slapen aan de hand van de ingesteld frequentie.    
+  }
+  return 0;
+}
+
+`
