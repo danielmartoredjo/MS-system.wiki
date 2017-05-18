@@ -4,7 +4,7 @@ When located inside the nodes map which is located at:
 (*) = name of the node.  
 
 The folders and files shown in the following image should be present.
-![](https://github.com/danielmartoredjo/MS-system/tree/ros/wiki-images/controlmotor_node.PNG)
+![](https://github.com/danielmartoredjo/MS-system/blob/ros/wiki-images/controlmotor_node.PNG)
 
 # Code example  
 On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
