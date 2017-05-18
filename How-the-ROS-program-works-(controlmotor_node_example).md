@@ -4,7 +4,16 @@ When located inside the nodes map which is located at:
 (*) = name of the node.  
 
 The folders and files shown in the following image should be present.
-![](https://github.com/danielmartoredjo/MS-system/blob/ros/wiki-images/controlmotor_node.PNG)
+![](https://github.com/danielmartoredjo/MS-system/blob/ros/wiki-images/controlmotor_node.PNG)  
+
+If the folder is changed to msg the following file should be located there.  
+`*_sensor.msg`  
+(*) = name to make it clear to which node it belongs.
+
+Inside this file the data that is published to the node is put. Here only the type of the published variable is given and the name. If this variable with the stated type exists on the node it will be shown on the msg. 
+```
+
+```
 
 # Code example  
 On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
