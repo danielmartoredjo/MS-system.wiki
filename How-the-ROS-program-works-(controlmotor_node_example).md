@@ -1,3 +1,11 @@
+# controlmotor_node folder build up  
+When located inside the nodes map which is located at:  
+`cd catkin_ws/src/ros-*/`  
+(*) = name of the node.  
+
+The folders and files shown in the following image should be present.
+
+
 # Code example  
 On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
 
