@@ -11,7 +11,7 @@ Index:
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
 * Other/WIP
-  * [GPIO Mapping](https://github.com/danielmartoredjo/MS-system/wiki/GPIO's-pinout)  
+  * [GPIO Mapping](https://github.com/danielmartoredjo/MS-system/wiki/GPIO's-mapping)  
   * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)  
   * [Reading out HC SR04 ultrasonic sensor](https://github.com/danielmartoredjo/MS-system/wiki/Reading-out-HC-SR04-ultrasonic-sensor)
   * [Controlmotor_node example](https://github.com/danielmartoredjo/MS-system/wiki/How-the-ROS-program-works-(controlmotor_node_example))  
