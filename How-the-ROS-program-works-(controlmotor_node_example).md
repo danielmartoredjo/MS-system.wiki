@@ -1,6 +1,6 @@
 # controlmotor_node folder build up  
 When located inside the nodes map which is located at:  
-`cd ~/catkin_ws/src/ros-*/`  
+`cd catkin_ws/src/ros-*/`  
 (*) = name of the node.  
 
 The folders and files shown in the following image should be present.
@@ -15,7 +15,38 @@ When opening the file `package.xml` the package information is shown. This needs
 ```
 Here it is evident that the **name** in this case should be controlmotor since it is for the controlmotor-node. The version of the package can be changed if the package is finished then it should be set to **version** 1.0.0 this is done for clarity. At last the **discription** should be `The <name> package`. 
 
-After this also the CMakelist.txt file needs to be eddited accordingly.
+After this also the CMakelist.txt file needs to be eddited accordingly. Here will also only the code be shown that needs to be changed per node.  
+The first line that needs changing is `project(<name>)` here in the name of the package should be stated to keep the whole node consistent.
+Next up **find_package** should look like this:
+```xml
+find_package(catkin REQUIRED COMPONENTS
+  roscpp
+  rospy
+  std_msgs
+  message_generation
+#  sensor_msgs
+)
+```
+
+Then in **add_message_files** the `.msg` file(s) should be stated. 
+```xml
+ add_message_files(
+   FILES
+   control_sensor.msg
+ )
+```
+
+**generate_messages** has to look like this in order to be able to use the std_msgs. 
+```xml
+ generate_messages(
+   DEPENDENCIES
+   std_msgs  # Or other packages containing msgs
+ )
+```
+**add_executable** give the node name and the path to the cpp file from the node folder.
+```xml
+add_executable(controlmotor_node src/controlmotor_node.cpp)
+```
 
 
 If the folder is changed to msg the following file should be located there.  
