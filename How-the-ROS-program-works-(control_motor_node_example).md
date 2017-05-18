@@ -1,7 +1,7 @@
 #Code example  
 On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
 
-```smalltalk
+```objective-c
 #include <vector>
 #include <std_msgs/Float32.h> //nodig om naar de std_msgs/Float32 te kunnen publishen.
 #include <stdio.h>
