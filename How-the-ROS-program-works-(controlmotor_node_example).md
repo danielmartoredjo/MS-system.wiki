@@ -13,7 +13,10 @@ When opening the file `package.xml` the package information is shown. This needs
   <version>0.0.1</version>
   <description>The controlmotor package</description>
 ```
-Here it is evident that the **name** in this case should be controlmotor since it is for the controlmotor-node. The version of the package can be changed if the package is finished then it should be set to **version** 1.0.0 this is done for clarity. At last the **discription** should be `The **name** package`. 
+Here it is evident that the **name** in this case should be controlmotor since it is for the controlmotor-node. The version of the package can be changed if the package is finished then it should be set to **version** 1.0.0 this is done for clarity. At last the **discription** should be `The <name> package`. 
+
+After this also the CMakelist.txt file needs to be eddited accordingly.
+
 
 If the folder is changed to msg the following file should be located there.  
 `*_sensor.msg`  
