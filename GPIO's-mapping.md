@@ -1,3 +1,6 @@
+# GPIO's Pinout  
+Here the pin setup is given. This is done to give an overview of all pins that are used to determine which pins are still available.
+
 |GPIO | Pin # | Purpose | Direction on raspberry|
 |---|---|---|---|
 | 02 |  03 | Empty | None |
