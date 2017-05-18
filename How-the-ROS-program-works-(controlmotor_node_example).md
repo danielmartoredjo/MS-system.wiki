@@ -1,4 +1,4 @@
-# controlmotor_node folder build up  
+# The controlmotor_node folder build up  
 When located inside the nodes map which is located at:  
 `cd catkin_ws/src/ros-*/`  
 (*) = name of the node.  
@@ -97,8 +97,10 @@ Every thing in the code that is written as `drive.*` is a variable that is state
 (*) = the name of the node. 
 
 
-# Code example  
-On this page the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers.
+# Source code example  
+In part the code of the control_motor_node will be shown. This is to give an example of how the code could look like. Every line has comments to ensure it is easy to replicate when creating new nodes or new subscribers/publishers. 
+ 
+When navigating from the node folder the code will be located in `src/*.cpp`. 
 
 ```objective-c
 #include <vector>
