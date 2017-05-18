@@ -43,9 +43,18 @@ Then in **add_message_files** the `.msg` file(s) should be stated.
    std_msgs  # Or other packages containing msgs
  )
 ```
+
 **add_executable** give the node name and the path to the cpp file from the node folder.
 ```xml
 add_executable(controlmotor_node src/controlmotor_node.cpp)
+```
+
+**target_link_libraries** here specify need to be specified to link a library or executable target against.
+```xml
+target_link_libraries(controlmotor_node
+  ${catkin_LIBRARIES}
+  wiringPi
+)
 ```
 
 
