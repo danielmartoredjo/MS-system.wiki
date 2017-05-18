@@ -23,13 +23,13 @@ float32 pwM    # value the Motor pulse width is set too
 ```
 In the code writing to this values is done by:
 
-```objective-c 
+```objective-c
 motor_drive::drive_sensor drive;
 drive.sensor_id = "motor_drive";
 
 while(ros::ok()) {
     for (int i = 0; i < motor_drives.size(); ++i) {
-      drive.header.stamp = ros::Time::now(); //pu
+      drive.header.stamp = ros::Time::now(); 
       motor_drives[i].pwA = pwA;
       motor_drives[i].pwM = pwM;
       drive.pwA = motor_drives[i].motor_axis();
