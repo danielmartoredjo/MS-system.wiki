@@ -1,4 +1,4 @@
-|GPIO | Pin # | Purpose | Direction|
+|GPIO | Pin # | Purpose | Direction on raspberry|
 |---|---|---|---|
 | 02 |  03 | Empty | None |
 | 19 | 35 | PWM_Motor | out |
@@ -13,3 +13,12 @@
 | 18 | 12 | Sonar_2 Trigger | out |
 | 27 | 13 | Sonar_2 Echo | in |
 
+# Wire color coding  
+For the **Type** the output is the output as seen from the raspberry. So what the raspberry sends as data to the module.
+
+| Type | Colors |
+|---|---|
+| Vcc | Red, Orange |
+| Gnd | Black, Grey, Brown |
+| output | White, Yellow |
+| input | Purple, Green, Blue |
