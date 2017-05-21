@@ -1,9 +1,11 @@
-# Installing nessesary headers
+
+***
+# Installing necessary headers (optional)
 `sudo apt-get install raspberrypi-kernel-headers`
 
 # Pinout setup
-Motor PWM output: GPIO18.  
-Axis PWM output: GPIO17.  
+Motor PWM output: GPIO19.  
+Axis PWM output: GPIO26.  
 
 # Running the device driver
 navigate to the directory, then
