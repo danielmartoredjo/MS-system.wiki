@@ -28,3 +28,12 @@ B8:27:EB:AF:FF:31
 https://www.cnet.com/how-to/how-to-setup-bluetooth-on-a-raspberry-pi-3/
 
 https://www.raspberrypi.org/forums/viewtopic.php?p=919420#p919420
+
+digikey
+bluetoothctl
+(power on)
+scan on
+agent on
+pair (addr)
+trust (addr)
+connect (addr)
