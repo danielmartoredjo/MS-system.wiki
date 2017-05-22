@@ -37,3 +37,6 @@ agent on
 pair (addr)
 trust (addr)
 connect (addr)
+
+echo "TEST" > /dev/rfcomm0
+cat /dev/rfcomm0
