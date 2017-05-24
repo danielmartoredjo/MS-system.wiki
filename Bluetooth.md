@@ -61,3 +61,5 @@ https://myraspberryandme.wordpress.com/2013/11/20/bluetooth-serial-communication
 
 
 http://people.csail.mit.edu/albert/bluez-intro/index.html
+
+gcc -o name name.c -lbluetooth
