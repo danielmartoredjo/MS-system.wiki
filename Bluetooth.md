@@ -21,9 +21,10 @@ hcitool
 
 sudo hcitool lescan
 
-B8:27:EB:70:15:29
-B8:27:EB:AF:FF:31
+Op de auto B8:27:EB:70:15:29
+los B8:27:EB:AF:FF:31
 Telefoon Karolijn C0:EE:FB:42:F4:59
+Daniel B8:27:EB:5D:7B:C9
 
 ### (research)
 https://www.cnet.com/how-to/how-to-setup-bluetooth-on-a-raspberry-pi-3/
