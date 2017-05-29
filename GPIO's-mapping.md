@@ -3,6 +3,9 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 
 |GPIO | Pin # | Purpose | Direction on raspberry|
 |---|---|---|---|
+| NA | 1 | 3.3v | VCC |
+| NA | 2 | 5v | VCC |
+| NA | 39 | GND | GND |
 | 02 |  03 | Empty | None |
 | 19 | 35 | PWM_Motor | out |
 | 26 | 37 | PWM_Axis | out |
