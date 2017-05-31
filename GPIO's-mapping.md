@@ -18,6 +18,8 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 23 | 16 | Sonar_1 Echo | in |
 | 18 | 12 | Sonar_2 Trigger | out |
 | 27 | 13 | Sonar_2 Echo | in |
+| 17 | 11 | Hall_Sensor_0 | in |
+| 4 | 7 | Hall_Sensor_1 | in |
 
 # Wire color coding  
 For the **Type** the output is the output as seen from the raspberry. So what the raspberry sends as data to the module.
