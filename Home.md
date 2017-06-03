@@ -8,6 +8,7 @@ Index:
 * [Connecting to the Raspberry Pi (SSH)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-SSH)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Linux-Host)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Raspi-SSH-via-Windows-Host)
+  * [via MacOS host](https://github.com/danielmartoredjo/MS-system/wiki/Connect-with-a-MacOS-host)
 * [Connecting to the Raspberry Pi (VNC)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
