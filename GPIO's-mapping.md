@@ -14,15 +14,15 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 4 | 31 | Hunt_1 | in | 
 | 24 | 18 | Sonar_0 Trigger | out |
 | 25 | 22 | Sonar_0 Echo | in |
-| - | 19 | - | in |
-| - | 21 | - | in |
-| - | 23 | - | in |
 | 22 | 15 | Sonar_1 Trigger | out |
 | 23 | 16 | Sonar_1 Echo | in |
 | 18 | 12 | Sonar_2 Trigger | out |
 | 27 | 13 | Sonar_2 Echo | in |
 | 5 | 11 | Hall_Sensor_0 | in |
 | 6 | 7 | Hall_Sensor_1 | in |
+| - | 19 | - | in |
+| - | 21 | - | in |
+| - | 23 | - | in |
 
 # Wire color coding  
 For the **Type** the output is the output as seen from the raspberry. So what the raspberry sends as data to the module.
