@@ -14,6 +14,9 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 4 | 31 | Hunt_1 | in | 
 | 24 | 18 | Sonar_0 Trigger | out |
 | 25 | 22 | Sonar_0 Echo | in |
+| - | 19 | - | in |
+| - | 21 | - | in |
+| - | 23 | - | in |
 | 22 | 15 | Sonar_1 Trigger | out |
 | 23 | 16 | Sonar_1 Echo | in |
 | 18 | 12 | Sonar_2 Trigger | out |
