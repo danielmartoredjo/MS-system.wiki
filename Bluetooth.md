@@ -1,7 +1,7 @@
 # Gebruik en idee  
 message from client (master) to server (slave):
 "VXXXX_AYYYY"  
-XXXX -> snelheid in (rpm of km/h of m/h, het makkelijkste)   
+XXXX -> snelheid in rpm 
 YYYY -> versnelling in (whatever de sensor geeft of m/s2 of something)  
 "STOP" in geval van noodsituaties, door dit signaal moet de slave stoppen met rijden
   
