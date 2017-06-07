@@ -10,16 +10,16 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 19 | 35 | PWM_Motor | out |
 | 26 | 37 | PWM_Axis | out |
 | 21 | 40 | IR_0 | in |
-| 5 | 29 | Hunt_0 | in |
-| 6 | 31 | Hunt_1 | in |
+| 17 | 29 | Hunt_0 | in | 
+| 4 | 31 | Hunt_1 | in | 
 | 24 | 18 | Sonar_0 Trigger | out |
 | 25 | 22 | Sonar_0 Echo | in |
 | 22 | 15 | Sonar_1 Trigger | out |
 | 23 | 16 | Sonar_1 Echo | in |
 | 18 | 12 | Sonar_2 Trigger | out |
 | 27 | 13 | Sonar_2 Echo | in |
-| 17 | 11 | Hall_Sensor_0 | in |
-| 4 | 7 | Hall_Sensor_1 | in |
+| 5 | 11 | Hall_Sensor_0 | in |
+| 6 | 7 | Hall_Sensor_1 | in |
 
 # Wire color coding  
 For the **Type** the output is the output as seen from the raspberry. So what the raspberry sends as data to the module.
