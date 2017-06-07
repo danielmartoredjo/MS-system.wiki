@@ -1,5 +1,5 @@
 # Gebruik en idee  
-message from client to server:
+message from client (master) to server (slave):
 "VXXXX_AYYYY"  
 XXXX -> snelheid in (rpm of km/h of m/h, het makkelijkste)   
 YYYY -> versnelling in (whatever de sensor geeft of m/s2 of something)  
