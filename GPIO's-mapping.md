@@ -20,9 +20,9 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 27 | 13 | Sonar_2 Echo | in |
 | 5 | 11 | Hall_Sensor_0 | in |
 | 6 | 7 | Hall_Sensor_1 | in |
-| - | 19 | - | in |
-| - | 21 | - | in |
-| - | 23 | - | in |
+| - | 19 | MOSI | out |
+| - | 21 | MISO | in |
+| - | 23 | SCK | out |
 
 # Wire color coding  
 For the **Type** the output is the output as seen from the raspberry. So what the raspberry sends as data to the module.
