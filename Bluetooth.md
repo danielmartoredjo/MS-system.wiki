@@ -1,3 +1,10 @@
+# Gebruik en idee  
+message from client to server:
+VXXXX_AYYYY  
+XXXX -> snelheid in (rpm of km/h of m/h, het makkelijkste)   
+YYYY -> versnelling in (whatever de sensor geeft of m/s2 of something)  
+
+  
 ## Install BlueZ
 http://www.kernel.org/pub/linux/bluetooth/bluez-5.45.tar.xz //(find latest version and change version number accordingly)  
 
