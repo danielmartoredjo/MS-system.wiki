@@ -35,5 +35,5 @@ For the **Type** the output is the output as seen from the raspberry. So what th
 | input | Purple, Green, Blue |
 
 ***
-Project: MS-system | Author: Daniël, Max, Karolijn, Daan | Version: 1.0 | Date: 06/10/2017 
+Project: MS-system | Authors: Daniël, Max, Karolijn, Daan | Version: 1.0 | Date: 06/10/2017 
 ***
