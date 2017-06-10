@@ -93,3 +93,7 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=125922
 https://askubuntu.com/questions/448412/cannot-connect-hc-05-bluetooth-module-in-ubuntu-13-04
 
 https://myraspberryandme.wordpress.com/2013/11/20/bluetooth-serial-communication-with-hc-05/
+
+***
+Project: MS-system | Author: Karolijn | Version: 1.0 | Date: 06/10/2017 
+***
