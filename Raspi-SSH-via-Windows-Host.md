@@ -35,3 +35,7 @@ PuTTY is a executable for windows which can be downloaded from their official we
 6. Open the connection.
 7. Enter the user name "pi" if prompted (Only of you didn't use the pi@ in putty)
 8. Enter the password and done.
+
+***
+Project: MS-system | Author: Daniël | Version: 1.0 | Date: 06/10/2017 
+***
