@@ -39,5 +39,5 @@ Next up the following code can be used to find all the currently running topics.
 > rostopic echo /{topic name} 
 
 ***
-Project: MS-system | Autor: Daan | Version: 1.0 | Date: 06/10/2017 
+Project: MS-system | Author: Daan | Version: 1.0 | Date: 06/10/2017 
 ***
