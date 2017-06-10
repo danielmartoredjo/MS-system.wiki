@@ -40,3 +40,7 @@ Change Axis active time: "A1400" -- set the axis pwm active time to 1400 microse
 **Send only chars (String)**  
 **Always send in upper cases**  
 example: "M0080" -- set the motor pwm active time to 80 microseconds.
+
+***
+Project: MS-system | Author: Daniël | Version: 1.0 | Date: 06/10/2017 
+***
