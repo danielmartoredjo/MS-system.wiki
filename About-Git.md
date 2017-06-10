@@ -12,3 +12,7 @@ Some usefull git commands:
 * `git status`: Show the working tree status
 * `git commit`: create a commit (local)
 * `git push`: push local commits to the remote (online). **Always pull before pushing**
+
+***
+Project: MS-system | Author: Daniël | Version: 1.0 | Date: 06/10/2017 
+***
