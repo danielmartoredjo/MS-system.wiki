@@ -20,4 +20,8 @@ Motor driving on slow speed. Schmitt trigger. Start on 1600 pwm and decrease to 
 
 Wheel Axis pulse width vs angle.
 
-In verband met de ESC bij de throttle moet er eerst een 1.52 ms signaal gestuurd worden bij startup, daarna kan een ander signaal gestuurd worden. Wordt dit niet gedaan dan werkt de hele throttle niet
+In verband met de ESC bij de throttle moet er eerst een 1.52 ms signaal gestuurd worden bij startup, daarna kan een ander signaal gestuurd worden. Wordt dit niet gedaan dan werkt de hele throttle niet.
+
+***
+Project: MS-system | Author: Max | Version: 1.0 | Date: 06/10/2017 
+***
