@@ -21,3 +21,7 @@ On the PC open remmina and make a new connection with the corresponding settings
 ![](https://github.com/danielmartoredjo/MS-system/blob/master/wiki-images/VNC.PNG)
 
 Now connect and viola.
+
+***
+Project: MS-system | Author: Daniël | Version: 1.0 | Date: 06/10/2017 
+***
