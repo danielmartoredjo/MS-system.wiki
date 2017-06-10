@@ -15,3 +15,7 @@
 2. Execute command "ssh pi@xxx.xxx.xxx.xxx", where xxx.xxx.xxx.xxx is the ip address previously obtained.
 3. when prompted for a password, enter the password
 4. Done
+
+***
+Project: MS-system | Author: Daniël | Version: 1.0 | Date: 06/10/2017 
+***
