@@ -23,3 +23,7 @@ dist_km (distance moved in km) can be calculated using : dist_km = circ_cm/10000
 km_per_sec (speed in KM/s) calculated using: km_per_sec = dist_km / elapse
 
 km_per_hour (speed in KM/h) calculated using: km_per_hour = km_per_sec * 3600
+
+***
+Project: MS-system | Author: Max | Version: 1.0 | Date: 06/10/2017 
+***
