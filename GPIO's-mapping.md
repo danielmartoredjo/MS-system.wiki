@@ -9,6 +9,7 @@ Here the pin setup is given. This is done to give an overview of all pins that a
 | 02 |  03 | Empty | None |
 | 19 | 35 | PWM_Motor | out |
 | 26 | 37 | PWM_Axis | out |
+| 20 | 38 | PWM_Motor_Interceptor | in |
 | 21 | 40 | IR_0 | in |
 | 17 | 29 | Hunt_0 | in | 
 | 4 | 31 | Hunt_1 | in | 
