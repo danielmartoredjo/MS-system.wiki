@@ -23,7 +23,3 @@
   * [Snelheid van de auto](https://github.com/danielmartoredjo/MS-system/wiki/Snelheid-van-de-auto)
   * [Sublime text editor for file editing](https://github.com/danielmartoredjo/MS-system/wiki/Sublime-text-editor-for-file-editing)
 * [Troubleshooting](https://github.com/danielmartoredjo/MS-system/wiki/Troubleshooting)
-
-***
-Project: MS-system | Authors: Daniël, Max, Karolijn, Daan | Version: 1.0 | Date: 06/10/2017 
-***
