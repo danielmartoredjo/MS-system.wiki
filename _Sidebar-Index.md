@@ -1,4 +1,3 @@
-Index:
 * [Home](https://github.com/danielmartoredjo/MS-system/wiki)
 * [About ROS](https://github.com/danielmartoredjo/MS-system/wiki/About-ROS)
 * [About Git](https://github.com/danielmartoredjo/MS-system/wiki/About-Git)
@@ -11,6 +10,8 @@ Index:
 * [Connecting to the Raspberry Pi (VNC)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
+* [Starting the Master](https://github.com/danielmartoredjo/MS-system/wiki/Starting-the-Master)
+* [Starting the Slave](https://github.com/danielmartoredjo/MS-system/wiki/Starting-the-Slave)
 * Other/WIP
   * [GPIO Mapping](https://github.com/danielmartoredjo/MS-system/wiki/GPIO's-mapping)  
   * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)  
@@ -22,3 +23,7 @@ Index:
   * [Snelheid van de auto](https://github.com/danielmartoredjo/MS-system/wiki/Snelheid-van-de-auto)
   * [Sublime text editor for file editing](https://github.com/danielmartoredjo/MS-system/wiki/Sublime-text-editor-for-file-editing)
 * [Troubleshooting](https://github.com/danielmartoredjo/MS-system/wiki/Troubleshooting)
+
+***
+Project: MS-system | Authors: Daniël, Max, Karolijn, Daan | Version: 1.0 | Date: 06/10/2017 
+***
