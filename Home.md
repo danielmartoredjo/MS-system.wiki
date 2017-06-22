@@ -27,5 +27,5 @@ Index:
 * [Troubleshooting](https://github.com/danielmartoredjo/MS-system/wiki/Troubleshooting)
 
 ***
-Project: MS-system | Authors: Daniël, Max, Karolijn, Daan | Version: 1.0 | Date: 06/10/2017 
+Project: MS-system | Authors: Daniël, Max, Karolijn, Daan | Version: 1.2 | Date: 06/22/2017 
 ***
