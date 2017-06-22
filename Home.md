@@ -12,6 +12,8 @@ Index:
 * [Connecting to the Raspberry Pi (VNC)](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Linux host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
   * [via Windows host](https://github.com/danielmartoredjo/MS-system/wiki/Connecting-to-the-raspberry-pi-with-VNC)
+* [Starting the Master]()
+* [Starting the Slave]()
 * Other/WIP
   * [GPIO Mapping](https://github.com/danielmartoredjo/MS-system/wiki/GPIO's-mapping)  
   * [Bluetooth](https://github.com/danielmartoredjo/MS-system/wiki/Bluetooth)  
